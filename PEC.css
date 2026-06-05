@@ -1,0 +1,179 @@
+body {
+    background-color: rgb(56, 175, 40);
+}
+img{
+    float: left;
+    width: 200px;
+    padding: 10px 20px;
+}
+.seccion {
+    background: rgb(56, 175, 40);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    font-family:Arial, Helvetica, sans-serif;
+}
+p{
+    text-align: justify;
+}
+
+h2 {
+    color: rgb(0,0,0,1);
+}
+h3 {
+    text-align: center;
+  font-size: 30px;
+
+}
+.header-container
+{
+ display: flex;
+ background-color: rgb(233, 128, 52);
+}
+.logo{
+ float: left;
+ width: 100px;
+ padding: 40px 20px;
+}
+
+.imagen{
+ width: 90%;
+ margin-left: 55px;
+
+}
+.footer{
+    background: rgb(233, 128, 52);
+    padding: 10px 10px;
+    color: white;
+}
+
+.footer-contenido{
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    flex-wrap: wrap;
+}
+
+.item{
+    margin: 20px;
+    display: flex;
+    flex-direction: column; /* 🔥 esto los pone en vertical */
+    align-items: center; /* centra todo */
+    text-align: center;
+}
+.item p{
+    margin-top: 10px;
+}
+
+/* ICONOS */
+.item img{
+    width: 60px;
+    height: 60px;
+    background-color: white;
+    padding: 10px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+/* LINKS */
+.item a{
+    color: #aeeeff;
+    text-decoration: none;
+}
+
+.item a:hover{
+    text-decoration: underline;
+}
+
+.seccion{
+    background-color: white;
+    margin: 30px auto;
+    padding: 25px;
+    width: 85%;
+    border-radius: 15px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+/* TITULOS */
+.seccion h2{
+    text-align: center;
+    color: rgb(233, 128, 52);
+    margin-bottom: 15px;
+    border-bottom: 3px solid rgb(76, 227, 56);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* TEXTO */
+.seccion p{
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* LISTA */
+.seccion ul{
+    list-style: none;
+    padding: 0;
+}
+
+.seccion ul li{
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 8px;
+}
+.galeria{
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    grid-template-rows: 200px 200px;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.galeria{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 columnas */
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.galeria img{
+    width: 100%;
+    height: 200px; /* TODAS MISMO TAMAÑO */
+    object-fit: cover; /* recorta sin deformar */
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+/* EFECTO BONITO */
+.galeria img:hover{
+    transform: scale(1.05);
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+}
+
+/* EFECTO HOVER EN FILAS */
+tr:hover{
+    background-color: rgb(204, 235, 95);
+    transition: 0.3s;
+}
+.boton-regresar {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.boton-regresar a,
+.boton-regresar button {
+    background: #2c3e50;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton-regresar a:hover,
+.boton-regresar button:hover {
+    background: #1a252f;
+}

@@ -1,0 +1,190 @@
+body{
+    background-color: rgb(56, 175, 40);
+}
+
+img{
+    float: left;
+    width: 200px;
+    padding: 10px 20px;
+}
+
+h1{
+    float: right;
+    padding: 40px 20px;
+}
+
+.header-container
+{
+ display: flex;
+ background-color: rgb(233, 128, 52);
+}
+.anexos-container
+{
+ display: flex;
+ background-color: rgb(56, 175, 40);
+}
+.segundo-container
+{
+ display: flex;
+ background-color: rgb(56, 175, 40);
+ align-items: center;
+}
+h2{
+text-align: center;
+
+}
+.p{
+    text-align: center;
+    padding: 40px 0px;
+}
+main{
+background-color:
+rgba(255, 253, 73, 0.75);
+ width: 90%;
+ margin-left: auto;
+ margin-right: auto;
+ padding-bottom: 200px;
+}
+p{
+ text-align: justify;
+}
+
+.normal{
+ margin: 40px 100px;
+}
+
+.limpiar{
+ clear: both;
+}
+.logo{
+ float: left;
+ width: 100px;
+ padding: 40px 20px;
+}
+
+.imagen{
+ width: 90%;
+ margin-left: 55px;
+
+}
+nav{
+text-align: right;
+margin-right: 85px;
+margin-left: 60px;
+}
+
+
+ul{
+
+padding-top: 5px;
+
+padding-bottom: 5px;
+
+}
+
+li{
+
+display: inline;
+
+background-color: rgb(204, 235, 95);
+
+padding-top: 5px;
+
+padding-bottom: 5px;
+margin-left: 10px;
+}
+a{
+text-decoration: none;
+padding: 5px;
+}
+a:hover{
+background-color: rgb(223, 156, 55);
+color: rgb(204, 235, 95);
+}
+.footer{
+    background: rgb(233, 128, 52);
+    padding: 10px 10px;
+    color: white;
+}
+
+.footer-contenido{
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    flex-wrap: wrap;
+}
+
+.item{
+    margin: 20px;
+    display: flex;
+    flex-direction: column; /* 🔥 esto los pone en vertical */
+    align-items: center; /* centra todo */
+    text-align: center;
+}
+.item p{
+    margin-top: 10px;
+}
+
+/* ICONOS */
+.item img{
+    width: 60px;
+    height: 60px;
+    background-color: white;
+    padding: 10px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+/* LINKS */
+.item a{
+    color: #aeeeff;
+    text-decoration: none;
+}
+
+.item a:hover{
+    text-decoration: underline;
+}
+
+.contenedor-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 columnas */
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background-color: #f5f5f5;
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.docente{
+     float: center;
+    width: 200px;
+    padding: 10px 10px;
+    display:grid;
+    grid-template-columns: repeat(8, 1fr);
+}
+.boton-regresar {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.boton-regresar a,
+.boton-regresar button {
+    background: #2c3e50;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton-regresar a:hover,
+.boton-regresar button:hover {
+    background: #1a252f;
+}
